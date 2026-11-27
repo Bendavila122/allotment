@@ -9,27 +9,30 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@fontsource-variable/figtree": "^5.3.0",
-    "@fontsource/fraunces": "^5.3.0",
-    "@react-three/drei": "^10.7.9",
-    "@react-three/fiber": "^9.8.2",
-    "@supabase/supabase-js": "^2.119.2",
+    "@fontsource-variable/figtree": "5.3.0",
+    "@fontsource/fraunces": "5.3.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@supabase/supabase-js": "2.119.2",
     "next": "15.5.29",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "three": "^0.187.0",
-    "zustand": "^5.1.0"
+    "three": "0.187.0",
+    "zustand": "5.1.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "@types/three": "^0.187.0",
-    "eslint": "^9",
+    "@eslint/eslintrc": "3.3.7",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "eslint": "9.39.5",
     "eslint-config-next": "15.5.29",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
